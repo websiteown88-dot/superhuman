@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>體超 Super Human Fitness &amp; Studio</title>
+<meta name="description" content="體超 Super Human Fitness & Studio｜五星級場所、進口高級器材、親民的價格。首月 NT$600，歡迎預約參觀。">
+<link rel="icon" href="images/mark.webp">
+<style>
+:root{
+  --bg:#0C1726;--bg-2:#111F33;--card:#15263D;--card-2:#1A2E49;
+  --line:rgba(255,255,255,.11);--text:#F6F7F9;--muted:#A7B4C4;
+  --or:#FF7633;--or-2:#FF9257;--blue:#294C74;--cream:#F5F1ED;--ink:#1E2C3B;--ink-m:#5E6A76;
+  --max:1180px;--radius:26px;--shadow:0 30px 80px rgba(0,0,0,.35);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(var(--max),calc(100% - 40px));margin:0 auto}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:12.5px;font-weight:800;letter-spacing:.22em;color:var(--or);text-transform:uppercase}
+.eyebrow::before{content:"";width:30px;height:2px;background:var(--or)}
+.h2{font-size:clamp(34px,4.6vw,58px);line-height:1.18;font-weight:900;margin:18px 0 0;letter-spacing:.01em}
+.lead{color:var(--muted);font-size:16.5px;max-width:640px;margin:18px 0 0}
+.section{padding:120px 0;position:relative}
+.alt{background:var(--cream);color:var(--ink)}
+.alt .lead{color:var(--ink-m)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:0;font-weight:800;font-size:15.5px;transition:.25s var(--ease)}
+.btn-or{background:var(--or);color:#fff;box-shadow:0 14px 34px rgba(255,118,51,.32)}
+.btn-or:hover{background:var(--or-2);transform:translateY(-2px)}
+.btn-dk{background:rgba(255,255,255,.08);color:#fff;box-shadow:inset 0 0 0 1px var(--line)}
+.btn-dk:hover{background:rgba(255,255,255,.14)}
+.btn-wh{background:#fff;color:var(--bg)}
+.btn-wh:hover{transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+
+/* announce + header */
+.announce{background:var(--or);color:#fff;text-align:center;font-size:13px;font-weight:700;padding:8px 14px;letter-spacing:.04em}
+.announce b{font-weight:900}
+header{position:sticky;top:0;z-index:60;background:rgba(12,23,38,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;gap:30px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{height:38px;width:auto}
+.brand b{font-size:19px;font-weight:900;letter-spacing:.12em}
+.brand small{display:block;font-size:9.5px;letter-spacing:.24em;color:var(--muted);font-weight:700;line-height:1}
+.links{display:flex;gap:28px;margin-left:auto}
+.links a{font-size:14.5px;font-weight:700;color:#d8e0ea}
+.links a:hover{color:var(--or)}
+.nav .btn{min-height:42px;padding:0 20px;font-size:14px}
+.hb{display:none;margin-left:auto;width:44px;height:44px;border:0;background:none;color:#fff;font-size:24px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 80% 22%,rgba(255,118,51,.2),transparent 32%),radial-gradient(circle at 20% 70%,rgba(255,255,255,.06),transparent 34%),linear-gradient(#0E1A2B,#0A1320)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(#000 40%,transparent)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;min-height:calc(100svh - 112px);padding:80px 0 110px}
+.kick{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.22em;color:#d8e0ea}
+.kick i{width:8px;height:8px;border-radius:50%;background:var(--or);box-shadow:0 0 0 5px rgba(255,118,51,.2)}
+.hero h1{font-size:clamp(46px,6vw,80px);line-height:1.2;font-weight:900;margin:22px 0 0;letter-spacing:.015em}
+.hero h1 span{display:block}
+.hero h1 .hl{color:var(--or)}
+.hero .lead{color:#c3cedb;font-size:17px;max-width:540px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:46px;max-width:600px}
+.stats div{border-top:1px solid var(--line);padding-top:14px}
+.stats b{display:block;font-size:24px;font-weight:900;line-height:1.2}
+.stats b small{font-size:13px;color:var(--or);margin-right:2px}
+.stats span{font-size:12.5px;color:var(--muted)}
+.visual{position:relative;display:grid;place-items:center;min-height:560px}
+.ring{position:absolute;width:118%;aspect-ratio:1;border-radius:50%;border:1px solid var(--line);max-width:620px}
+.photo{position:relative;width:min(430px,88%);aspect-ratio:4/5;border-radius:34px;overflow:hidden;transform:rotate(3deg);box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.12)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:62% center}
+.float{position:absolute;background:rgba(10,19,32,.86);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:12px 16px;font-size:12px;color:var(--muted)}
+.float b{display:block;color:#fff;font-size:13px;font-weight:900;letter-spacing:.04em}
+.f1{right:2%;top:18%}.f2{left:0;bottom:16%}
+.f3{right:6%;bottom:6%;background:var(--or);border-color:transparent;color:#fff}
+.f3 b{font-size:26px;line-height:1.1}
+.scroll-hint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);display:flex;align-items:center;gap:14px;font-size:10.5px;letter-spacing:.3em;color:#6f8096}
+.scroll-hint::before,.scroll-hint::after{content:"";width:70px;height:1px;background:var(--line)}
+
+/* paths */
+.head{display:grid;grid-template-columns:1fr;gap:0;max-width:760px}
+.paths{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px}
+.path{position:relative;overflow:hidden;background:linear-gradient(165deg,rgba(255,255,255,.045),rgba(255,255,255,.015));border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px 34px;min-height:300px;transition:.35s var(--ease)}
+.path::after{content:"";position:absolute;right:-70px;bottom:-70px;width:150px;height:150px;border-radius:50%;border:1px solid rgba(255,255,255,.07)}
+.path:hover{transform:translateY(-6px);border-color:rgba(255,118,51,.45)}
+.path .p{font-size:12px;font-weight:800;letter-spacing:.2em;color:#8796aa}
+.path .ic{width:52px;height:52px;border-radius:16px;background:rgba(255,118,51,.16);display:grid;place-items:center;color:var(--or);margin:34px 0 26px}
+.path .ic svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.path h3{margin:0 0 10px;font-size:24px;font-weight:900;letter-spacing:.02em}
+.path p{margin:0;color:var(--muted);font-size:15px;line-height:1.75}
+.promise{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;margin-top:90px}
+.promise q{quotes:"「" "」";font-size:clamp(26px,3.4vw,42px);font-weight:900;line-height:1.45}
+.promise q::before,.promise q::after{color:var(--or)}
+.promise small{font-size:11px;letter-spacing:.2em;color:#7f90a6;text-align:right;line-height:1.7}
+
+/* facility (light) */
+.fac{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px;margin-top:56px}
+.zl{display:grid;gap:14px}
+.zone{display:grid;grid-template-columns:70px 1fr;gap:16px;align-items:center;background:#fff;border-radius:22px;padding:22px 24px;box-shadow:0 10px 30px rgba(30,44,59,.06)}
+.zone .no{font-size:30px;font-weight:900;color:var(--or)}
+.zone h3{margin:0;font-size:17.5px;font-weight:900}
+.zone p{margin:2px 0 0;font-size:14px;color:var(--ink-m)}
+.big{position:relative;border-radius:var(--radius);overflow:hidden;min-height:520px;color:#fff;display:flex;flex-direction:column;justify-content:flex-start;padding:34px}
+.big img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.big::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,23,38,.88) 0%,rgba(12,23,38,.25) 55%,rgba(12,23,38,.55) 100%)}
+.big>*{position:relative;z-index:1}
+.big .t{font-size:12px;font-weight:800;letter-spacing:.2em;color:var(--or)}
+.big h3{font-size:clamp(28px,3vw,40px);line-height:1.3;font-weight:900;margin:12px 0 0}
+.big .bot{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
+.big .bot span{background:rgba(255,255,255,.14);backdrop-filter:blur(6px);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.gallery figure{margin:0;border-radius:20px;overflow:hidden;position:relative;aspect-ratio:4/3}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.gallery figure:hover img{transform:scale(1.05)}
+.gallery figcaption{position:absolute;left:14px;bottom:12px;background:rgba(12,23,38,.8);color:#fff;border-radius:999px;padding:5px 14px;font-size:13px;font-weight:700}
+
+/* programs */
+.prog{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin-top:56px}
+.pc{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--card-2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:84px 30px 30px;min-height:250px;display:flex;flex-direction:column;justify-content:flex-end}
+.pc.hot{background:linear-gradient(140deg,#FF8A4C 0%,#FF7633 45%,#D9561B 100%);border:0;box-shadow:0 30px 70px rgba(255,118,51,.25)}
+.pc.wide{grid-column:1/-1;min-height:230px}
+.pc.hot{grid-row:span 2}
+.chip{position:absolute;top:24px;left:28px;font-size:10.5px;font-weight:900;letter-spacing:.18em;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:5px 12px}
+.pc h3{margin:0;font-size:clamp(26px,2.8vw,34px);font-weight:900;line-height:1.3}
+.pc p{margin:8px 0 0;color:var(--muted);font-size:14.5px;max-width:520px}
+.pc.hot p{color:#fff3ec}
+.pc .num{position:absolute;right:26px;bottom:6px;font-size:96px;font-weight:900;color:rgba(255,255,255,.07);line-height:1}
+.pc.hot .num{color:rgba(255,255,255,.18)}
+.pc .price{font-size:64px;font-weight:900;line-height:1;margin-bottom:8px}
+.pc .price small{font-size:20px;margin-right:4px}
+.pc ul{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;font-size:14px;color:#cfd8e3}
+.pc ul li::before{content:"✓ ";color:var(--or);font-weight:900}
+
+/* steps (light) */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+.step{background:#fff;border-radius:var(--radius);padding:28px;box-shadow:0 10px 30px rgba(30,44,59,.06)}
+.step .top{display:flex;align-items:center;gap:14px}
+.step .top b{width:38px;height:38px;border-radius:12px;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:13px}
+.step .top i{flex:1;height:1px;background:#e3ddd6}
+.step h3{margin:26px 0 8px;font-size:19px;font-weight:900}
+.step p{margin:0;color:var(--ink-m);font-size:14.5px}
+
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font-weight:800;font-size:17px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);color:var(--or);font-size:24px;font-weight:400}
+details[open] summary::after{content:"−"}
+details p{margin:-6px 0 22px;color:var(--muted);font-size:15px;padding-right:30px}
+
+/* booking */
+.booking{padding:40px 0 120px}
+.bk{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;border-radius:34px;padding:54px;background:radial-gradient(circle at 15% 10%,rgba(255,255,255,.16),transparent 40%),linear-gradient(135deg,#FF8A4C,#F0661F 55%,#C24F15);box-shadow:0 40px 90px rgba(255,118,51,.28)}
+.bk h2{font-size:clamp(32px,4vw,50px);line-height:1.2;font-weight:900;margin:0}
+.bk>div>p{color:#fff2ea;margin:16px 0 0}
+.form{background:rgba(255,255,255,.93);color:var(--ink);border-radius:24px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:800}
+.form .full{grid-column:1/-1}
+.form input,.form select,.form textarea{font:inherit;font-size:16px;font-weight:400;border:1px solid #e0d9d2;border-radius:14px;padding:11px 14px;background:#fff;color:var(--ink)}
+.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid var(--or);border-color:transparent}
+.form .btn{width:100%}
+.form small{grid-column:1/-1;color:var(--ink-m);font-size:12.5px;line-height:1.6}
+.out{grid-column:1/-1;display:none;background:var(--cream);border-radius:14px;padding:14px;font-size:14px;white-space:pre-wrap}
+.out.show{display:block}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:70px 0 30px;color:var(--muted);font-size:14.5px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+.fg img{height:84px;width:auto}
+.fg h4{color:#fff;margin:0 0 12px;font-size:15px}
+.fg a{display:block;padding:3px 0}.fg a:hover{color:var(--or)}
+.copy{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid var(--line);margin-top:50px;padding-top:22px;font-size:12.5px}
+
+.fab{position:fixed;right:20px;bottom:20px;z-index:50;display:flex;align-items:center;gap:10px;background:#06C755;color:#fff;border-radius:40px;padding:9px 18px 9px 10px;box-shadow:0 12px 30px rgba(0,0,0,.35);font-size:13px;font-weight:900}
+.fab svg{width:30px;height:30px}
+.fab small{display:block;font-size:9.5px;letter-spacing:.14em;opacity:.9;line-height:1.1}
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,30px);opacity:0;background:#fff;color:var(--ink);padding:13px 22px;border-radius:999px;z-index:90;transition:.3s;pointer-events:none;font-weight:700;font-size:14.5px;max-width:calc(100% - 40px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+@media (max-width:980px){
+  .links,.nav .btn{display:none}.hb{display:block}
+  header.open .links{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;background:#0C1726;padding:6px 20px 20px;gap:0;border-bottom:1px solid var(--line)}
+  header.open .links a{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .hero-grid{grid-template-columns:1fr;min-height:0;padding:56px 0 90px;gap:30px}
+  .visual{min-height:440px}
+  .paths,.steps{grid-template-columns:1fr 1fr}
+  .path{min-height:0}
+  .fac,.prog,.faq,.bk{grid-template-columns:1fr}
+  .pc.hot{grid-row:auto}
+  .big{min-height:400px}
+  .bk{padding:36px 26px}
+  .section{padding:90px 0}
+  .fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/-1}
+}
+@media (max-width:600px){
+  .wrap{width:calc(100% - 32px)}
+  .stats{grid-template-columns:1fr 1fr;gap:14px 18px}
+  .acts .btn{flex:1}
+  .visual{min-height:380px}
+  .paths,.steps,.gallery{grid-template-columns:1fr}
+  .promise{grid-template-columns:1fr}.promise small{text-align:left}
+  .pc ul{grid-template-columns:1fr}
+  .pc .price{font-size:52px}
+  .form{grid-template-columns:1fr;padding:20px}
+  .fab{padding:8px}.fab span{display:none}
+  .announce{font-size:12px}
+  .scroll-hint{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="announce">首月 <b>NT$600</b>｜五星級場所・進口高級器材・親民的價格</div>
+<header id="hdr">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="體超首頁"><img src="images/mark.webp" alt="體超標誌"><span><b>體超</b><small>SUPER HUMAN</small></span></a>
+    <nav class="links" aria-label="主選單">
+      <a href="#start">適合誰</a>
+      <a href="#facility">場館特色</a>
+      <a href="#programs">服務方案</a>
+      <a href="#faq">常見問題</a>
+    </nav>
+    <a class="btn btn-wh" href="#booking">預約參觀</a>
+    <button class="hb" id="hb" aria-label="開啟選單" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="rv">
+      <div class="kick"><i></i>SUPER HUMAN FITNESS &amp; STUDIO</div>
+      <h1><span>五星級場所</span><span>進口高級器材</span><span class="hl">親民的價格</span></h1>
+      <p class="lead">給會員一個好好訓練的地方，也給教練一個好好教學的地方。體超是一間結合高品質訓練體驗與自由教練友善環境的精品健身中心。</p>
+      <div class="acts">
+        <a class="btn btn-or" href="#booking">預約參觀，首月 NT$600 →</a>
+        <a class="btn btn-dk" href="#facility">看場館特色</a>
+      </div>
+      <div class="stats">
+        <div><b><small>NT$</small>600</b><span>首月體驗價</span></div>
+        <div><b>4 大</b><span>訓練分區</span></div>
+        <div><b>1 on 1</b><span>私人教練指導</span></div>
+        <div><b>月繳</b><span>離峰／全時段</span></div>
+      </div>
+    </div>
+    <div class="visual rv" aria-hidden="true">
+      <div class="ring"></div>
+      <div class="photo"><img src="images/pt-coaching.webp" alt=""></div>
+      <div class="float f1"><b>FREE WEIGHT</b>啞鈴・深蹲架・滑輪器材</div>
+      <div class="float f2"><b>BEGINNER FRIENDLY</b>第一次訓練也有人帶</div>
+      <div class="float f3"><b>NT$600</b>首月體驗</div>
+    </div>
+  </div>
+  <div class="scroll-hint">SCROLL TO EXPLORE</div>
+</section>
+
+<section class="section" id="start">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="eyebrow">Choose your start</div>
+      <h2 class="h2">你的起點不同，<br>在體超都找得到方向。</h2>
+      <p class="lead">你不需要先很會運動才開始。很多時候，越不知道從哪裡開始，越適合先有人幫你把方向整理清楚。</p>
+    </div>
+    <div class="paths">
+      <div class="path rv"><div class="p">PATH 01</div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/></svg></div><h3>第一次健身</h3><p>從器材認識、基本動作到訓練觀念，第一次走進健身房也能安心開始。</p></div>
+      <div class="path rv"><div class="p">PATH 02</div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 9-9 9-9-9z"/></svg></div><h3>體態目標</h3><p>增肌、減脂、改善體態，把有限的訓練時間用在更有方向的安排上。</p></div>
+      <div class="path rv"><div class="p">PATH 03</div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></div><h3>進階突破</h3><p>練了一段時間卻卡住？調整課表、動作與強度，讓訓練真正往上升級。</p></div>
+      <div class="path rv"><div class="p">PATH 04</div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div><h3>教練帶學生</h3><p>自由教練友善場地，學生不另收場地費，專業教學更自在。</p></div>
+    </div>
+    <div class="promise rv">
+      <q>你缺的，可能不是專業，而是一個能安心教學的空間。</q>
+      <small>SUPER HUMAN<br>FOUNDER'S NOTE</small>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="facility">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="eyebrow">Five-star space. Imported equipment.</div>
+      <h2 class="h2">五星級訓練環境，<br>把每一坪留給真正的進步。</h2>
+      <p class="lead">從器材配置、訓練動線到整體空間感，體超提供乾淨、舒適、具專業感的訓練環境，讓會員安心訓練，也讓教練專注於教學品質。</p>
+    </div>
+    <div class="fac">
+      <div class="zl">
+        <div class="zone rv"><div class="no">01</div><div><h3>自由重量區</h3><p>進口啞鈴架、深蹲架、訓練椅與滑輪器材，肌力與增肌訓練更直接。</p></div></div>
+        <div class="zone rv"><div class="no">02</div><div><h3>草皮運動區</h3><p>開放舒適的草皮空間，讓團體訓練更自在，也更有互動感。</p></div></div>
+        <div class="zone rv"><div class="no">03</div><div><h3>有氧訓練區</h3><p>明亮開放的空間與專業跑步機，熱身、心肺與減脂一次到位。</p></div></div>
+        <div class="zone rv"><div class="no">04</div><div><h3>私人教練授課區</h3><p>一對一指導，專注每個動作細節。</p></div></div>
+      </div>
+      <div class="big rv">
+        <img src="images/zone-weights.webp" alt="體超自由重量區的啞鈴架、深蹲架與訓練椅" loading="lazy">
+        <div class="t">BUILT FOR TRAINING</div>
+        <h3>五星級的享受，<br>不用五星級的價格。</h3>
+        <div class="bot"><span>五星級場所</span><span>進口高級器材</span><span>首月 NT$600</span></div>
+      </div>
+    </div>
+    <div class="gallery">
+      <figure class="rv"><img src="images/zone-turf.webp" alt="草皮運動區" loading="lazy"><figcaption>草皮運動區</figcaption></figure>
+      <figure class="rv"><img src="images/zone-cardio.webp" alt="有氧區跑步機" loading="lazy"><figcaption>有氧訓練區</figcaption></figure>
+      <figure class="rv"><img src="images/zone-pt.webp" alt="私人教練授課區" loading="lazy"><figcaption>私人教練授課區</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="programs">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="eyebrow">Programs &amp; services</div>
+      <h2 class="h2">從首月體驗，到練出成果。<br>每一步都接得上。</h2>
+      <p class="lead">場地使用、私人教練、自由教練場地租借，依需求選擇、彈性搭配，不需要看懂複雜條款。</p>
+    </div>
+    <div class="prog">
+      <div class="pc hot rv"><span class="chip">FIRST MONTH</span><div class="price"><small>NT$</small>600</div><h3>首月體驗</h3><p>先用一個月好好感受五星級場所與進口器材，再決定最適合你的方案。</p><span class="num">01</span></div>
+      <div class="pc rv"><span class="chip">PERSONAL TRAINING</span><h3>一對一私人教練</h3><p>個人化訓練規劃、器材操作指導、動作調整、增肌減脂、體態改善及訓練進度追蹤。</p><span class="num">02</span></div>
+      <div class="pc rv"><span class="chip">RECOVERY</span><h3>筋膜放鬆課</h3><p>改善肌肉緊繃與身體活動受限，舒緩運動後疲勞、提升關節活動度與身體舒適度。</p><span class="num">03</span></div>
+      <div class="pc wide rv" id="coach"><span class="chip">COACH RENTAL</span><h3>自由教練場地租借</h3><p>給自由教練一個好好教學的地方。場地費由教練支付，所帶學生不另收場地費。</p><span class="num">04</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="eyebrow">Your first visit</div>
+      <h2 class="h2">第一次來，不需要先會練。</h2>
+      <p class="lead">把複雜的健身選擇，變成三個簡單步驟。</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="top"><b>01</b><i></i></div><h3>留下你的需求</h3><p>想減脂、增肌、改善體態，或只是想重新開始都可以，填寫下方預約資料或加官方 LINE。</p></div>
+      <div class="step rv"><div class="top"><b>02</b><i></i></div><h3>到場館親自看看</h3><p>實際走一圈五星級訓練空間與進口器材，了解場地、私教與各項服務。</p></div>
+      <div class="step rv"><div class="top"><b>03</b><i></i></div><h3>首月 NT$600 開始</h3><p>選擇離峰或全時段方案，需要的話再搭配私人教練或筋膜放鬆。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap faq">
+    <div class="rv">
+      <div class="eyebrow">FAQ</div>
+      <h2 class="h2">開始之前，<br>你可能想知道。</h2>
+      <p class="lead">還有其他問題，填寫下方預約資料或加官方 LINE，我們會協助你確認。</p>
+    </div>
+    <div class="rv">
+      <details open><summary>首月 NT$600 怎麼參加？</summary><p>預約參觀或加官方 LINE，工作人員會說明首月優惠的適用條件與辦理方式。</p></details>
+      <details><summary>場地使用方案怎麼選？</summary><p>離峰場地使用：平日 16:00 前入場、週末全日可使用；全時段場地使用：營業時間內皆可使用。兩種皆為月繳方案。</p></details>
+      <details><summary>月繳隨時可以退嗎？</summary><p>可以。會員因個人因素要求退會時，可隨時依俱樂部規定辦理。當月未滿 15 日，以半個月計；逾 15 日，以一個月計。退會另收 NT$600 手續費。完成退會手續後，俱樂部將於 24 小時內通知信用卡銀行停止扣款；除特殊情況外，不接受電話或其他方式提出申請。</p></details>
+      <details><summary>私人教練課程包含什麼？</summary><p>一對一私人教練課程提供個人化訓練規劃、器材操作指導、動作調整、增肌減脂、體態改善及訓練進度追蹤。費用依課程安排，歡迎預約諮詢。</p></details>
+      <details><summary>自由教練可以帶學生嗎？</summary><p>可以。場地租借費由自由教練支付，所帶學生不另收場地費。</p></details>
+      <details><summary>如何預約參觀？</summary><p>填寫下方預約資料產生訊息後貼到官方 LINE，或直接加入官方 LINE，工作人員即可協助確認時段。</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <div class="wrap">
+    <div class="bk rv">
+      <div>
+        <h2>你的第一步，<br>首月 NT$600 開始。</h2>
+        <p>留下需求，先預約參觀。讓我們知道你想改善什麼，再給你最適合的開始方式。</p>
+      </div>
+      <form class="form" id="bkForm">
+        <label>姓名<input name="name" required placeholder="怎麼稱呼你？" autocomplete="name"></label>
+        <label>聯絡電話<input name="tel" type="tel" required placeholder="09xx-xxx-xxx" autocomplete="tel"></label>
+        <label>主要需求<select name="need"><option>首月體驗／場地會員</option><option>一對一私人教練</option><option>筋膜放鬆</option><option>自由教練場租</option><option>其他</option></select></label>
+        <label>方便時段<select name="time"><option>平日上午</option><option>平日下午</option><option>平日晚上</option><option>週末</option><option>尚未確定</option></select></label>
+        <label class="full">想先讓我們知道的事<textarea name="note" rows="3" placeholder="例如：想減脂、第一次重訓、想了解離峰方案…"></textarea></label>
+        <div class="full"><button class="btn btn-or" type="submit">產生預約訊息</button></div>
+        <div class="out" id="out"></div>
+        <a class="btn btn-dk full" id="goLine" href="https://lin.ee/tpm0jwk" target="_blank" rel="noopener noreferrer" style="display:none;background:#06C755;color:#fff">開啟官方 LINE 貼上訊息 ↗</a>
+        <small>送出後會產生一段預約文字並複製到剪貼簿，貼到體超官方 LINE 即可。此頁不會將個資上傳到伺服器。</small>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div><img src="images/logo.webp" alt="Super Human Fitness &amp; Studio Logo"><p style="margin:16px 0 0;max-width:340px">五星級場所、進口高級器材、親民的價格。給會員一個好好訓練的地方，也給教練一個好好教學的地方。</p></div>
+      <div><h4>快速導覽</h4><a href="#start">適合誰</a><a href="#facility">場館特色</a><a href="#programs">服務方案</a><a href="#faq">常見問題</a></div>
+      <div><h4>聯絡我們</h4><a href="#booking" data-need="首月體驗／場地會員">預約參觀</a><a href="#booking" data-need="自由教練場租">自由教練合作</a><a href="#booking">官方 LINE 預約</a></div>
+    </div>
+    <div class="copy"><span>© 2026 Super Human Fitness &amp; Studio 體超健身中心</span><span>Five-star space, friendly price.</span></div>
+  </div>
+</footer>
+
+<a class="fab" href="https://lin.ee/tpm0jwk" target="_blank" rel="noopener noreferrer" aria-label="加入體超官方 LINE（另開分頁）">
+  <svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#fff" d="M34 18c0-7-6.3-12-14-12S6 11 6 18c0 6.3 5.2 10.4 11.5 11.6.7.2.8.5.7 1.1l-.5 2.6c-.1.5.3.8.8.5C22 32 34 25.4 34 18Z"/></svg>
+  <span><small>LINE OFFICIAL</small>官方 LINE 詢問</span>
+</a>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+  const hdr=document.getElementById('hdr'),hb=document.getElementById('hb');
+  hb.addEventListener('click',()=>{const o=hdr.classList.toggle('open');hb.setAttribute('aria-expanded',o);hb.textContent=o?'✕':'☰'});
+  document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{hdr.classList.remove('open');hb.textContent='☰'}));
+  const toast=document.getElementById('toast');
+  const show=t=>{toast.textContent=t;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),3200)};
+  const f=document.getElementById('bkForm'),out=document.getElementById('out');
+  f.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const d=Object.fromEntries(new FormData(f));
+    const msg=`【體超 預約參觀】\n姓名：${d.name}\n電話：${d.tel}\n需求：${d.need}\n方便時段：${d.time}\n備註：${d.note||'無'}`;
+    out.textContent=msg;out.classList.add('show');document.getElementById('goLine').style.display='flex';
+    try{await navigator.clipboard.writeText(msg);show('已複製預約訊息，請貼到官方 LINE')}catch(err){show('請長按上方文字複製，再貼到官方 LINE')}
+  });
+  document.querySelectorAll('a[data-need]').forEach(a=>a.addEventListener('click',()=>{f.need.value=a.dataset.need;setTimeout(()=>f.name.focus({preventScroll:true}),600)}));
+  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
